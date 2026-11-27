@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes travaux — Louange Kanfonhoue</title>
+    <meta name="description" content="Projets de géomatique de Louange Kanfonhoue : SIG, télédétection, cartographie, données terrain et développement.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .navbar { position: static !important; background: #111 !important; }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">LOUANGE</a>
+        <nav class="nav-links">
+            <a href="index.html#apropos">À propos</a>
+            <a href="index.html#competences">Compétences</a>
+            <a href="projets.html">Projets</a>
+            <a href="index.html#experiences">Expériences</a>
+            <a href="index.html#parcours">Parcours</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="section projects-section">
+
+            <div class="section-heading">
+                <p class="eyebrow dark">MES TRAVAUX</p>
+                <h2>Tous mes projets.</h2>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">Tous</button>
+                <button class="filter" data-filter="sig">SIG</button>
+                <button class="filter" data-filter="teledetection">Télédétection</button>
+                <button class="filter" data-filter="terrain">Terrain</button>
+                <button class="filter" data-filter="developpement">Développement</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- ===== PROJET : OUIDAH ===== -->
+                <article class="project-card" data-category="teledetection">
+                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-info">
+                        <span>TÉLÉDÉTECTION · SIG</span>
+                        <h3>Évolution des mangroves à Ouidah</h3>
+                        <a href="projets/ouidah.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <!-- ===== PROJET : MARNE ===== -->
+                <article class="project-card" data-category="sig">
+                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-info">
+                        <span>SIG · HYDROLOGIE</span>
+                        <h3>Bassins versants de la Marne</h3>
+                        <a href="projets/marne.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <!-- ===== PROJET : CROIX-ROUGE ===== -->
+                <article class="project-card" data-category="teledetection">
+                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-info">
+                        <span>TÉLÉDÉTECTION</span>
+                        <h3>Évolution du campus Croix-Rouge</h3>
+                        <a href="projets/croix-rouge.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <!-- ===== PROJET : LIVRE ===== -->
+                <article class="project-card" data-category="sig">
+                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-info">
+                        <span>HYDROLOGIE · SIG</span>
+                        <h3>Bassin versant de la Livre</h3>
+                        <a href="projets/livre.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <!-- ===== PROJET : REIMS ===== -->
+                <article class="project-card" data-category="sig">
+                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-info">
+                        <span>ANALYSE SPATIALE</span>
+                        <h3>Densité de population de Reims</h3>
+                        <a href="projets/reims.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <!-- ===== PROJET : ARDRE ===== -->
+                <article class="project-card" data-category="sig">
+                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-info">
+                        <span>RELIEF · HYDROGRAPHIE</span>
+                        <h3>Morphodynamique de l'Ardre supérieur</h3>
+                        <a href="projets/ardre.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <!-- ===== PROJET : PLATEFORME ===== -->
+                <article class="project-card" data-category="developpement">
+                    <div class="project-image placeholder"><span>PLATEFORME</span></div>
+                    <div class="project-info">
+                        <span>DÉVELOPPEMENT WEB · DONNÉES</span>
+                        <h3>Plateforme de gestion des consommables</h3>
+                        <a href="projets/plateforme.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <!-- ===== POUR AJOUTER UN NOUVEAU PROJET : copier un bloc <article> complet
+                     ci-dessus, le coller ici, puis changer data-category, le titre et le lien ===== -->
+
+            </div>
+
+            <p style="margin-top: 48px;">
+                <a href="index.html">← Retour à l'accueil</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('.filter').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.filter').forEach(function (b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                var f = btn.getAttribute('data-filter');
+                document.querySelectorAll('.project-card').forEach(function (card) {
+                    card.style.display = (f === 'all' || card.getAttribute('data-category') === f) ? '' : 'none';
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
