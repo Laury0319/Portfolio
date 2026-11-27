@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Densité de population de Reims — Louange Kanfonhoue</title>
+    <meta name="description" content="Carte de la densité de population de Reims à partir du carroyage statistique de l'INSEE, réalisée par SIG.">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+body{background:#f6f5f1;color:#1a1a1a}
+.navbar{position:static !important;background:#111 !important}
+.navbar a{color:#fff}
+.project-page{max-width:900px;margin:0 auto;padding:56px 24px 80px;line-height:1.7;background:#f6f5f1;color:#1a1a1a}
+.project-page h1{margin:10px 0 6px;font-size:2.1rem;line-height:1.2}
+.project-page h2{margin:44px 0 10px;font-size:1.3rem}
+.project-page .subtitle{font-weight:600;margin:0 0 18px}
+.project-page .intro{font-size:1.08rem}
+.project-page ul{padding-left:1.2em}
+.project-page li{margin:6px 0}
+.project-page figure{margin:28px 0}
+.project-page figure img{max-width:100%;height:auto;display:block;margin:0 auto;border:1px solid #ddd;background:#fff}
+.project-page figure.portrait img{max-width:520px}
+.project-page figcaption{font-size:.9rem;opacity:.75;margin-top:8px;text-align:center}
+.project-page .facts{margin:18px 0;padding:14px 18px;background:#fff;border-left:4px solid #111;font-size:.95rem}
+.project-page .facts p{margin:4px 0}
+.project-page .back-link{display:inline-block;margin-top:48px;color:#111}
+</style>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="../index.html" class="logo">LOUANGE</a>
+        <nav class="nav-links">
+            <a href="../index.html#apropos">À propos</a>
+            <a href="../index.html#competences">Compétences</a>
+            <a href="../projets.html">Projets</a>
+            <a href="../index.html#experiences">Expériences</a>
+            <a href="../index.html#parcours">Parcours</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="project-page">
+
+        <p class="eyebrow dark">SIG · ANALYSE SPATIALE</p>
+        <h1>Densité de population de Reims</h1>
+        <p class="subtitle">Carroyage statistique et contrastes intra-urbains</p>
+
+        <div class="facts">
+            <p><strong>Sources :</strong> carroyage statistique INSEE ; limite communale BD TOPO, IGN</p>
+            <p><strong>Système de coordonnées :</strong> RGF93 / Lambert-93</p>
+            <p><strong>Réalisation :</strong> Louange Kanfonhoue, janvier 2026</p>
+        </div>
+
+        <p class="intro">Objectif : analyser la répartition spatiale de la densité de population sur la commune de Reims à partir d'un carroyage statistique, afin d'identifier les zones de concentration démographique et les contrastes intra-urbains.</p>
+
+        <figure class="portrait">
+            <img src="../images/projets/reims.jpg" alt="Carte de la densité de population de Reims par carreaux" loading="lazy">
+            <figcaption>Carte de densité de la population de Reims</figcaption>
+        </figure>
+
+        <h2>Données mobilisées</h2>
+        <ul>
+            <li>Carroyage statistique INSEE (maille régulière) ;</li>
+            <li>Limite administrative : BD TOPO, IGN.</li>
+        </ul>
+
+        <h2>Traitements et méthodes</h2>
+        <ul>
+            <li>Import du carroyage et jointure attributaire avec les données de population ;</li>
+            <li>Calcul de la densité (hab./km²) par carreau ;</li>
+            <li>Classification en trois classes de densité (de 25 à 4 638, de 4 638 à 11 750, de 11 750 à 36 875 hab./km²) ;</li>
+            <li>Représentation choroplèthe, du jaune au rouge foncé, pour traduire l'intensité démographique ;</li>
+            <li>Ajout du contour communal pour contextualiser la distribution.</li>
+        </ul>
+
+        <h2>Intérêt analytique</h2>
+        <ul>
+            <li>Mise en évidence des secteurs les plus densément peuplés (centre, quartiers d'habitat collectif) ;</li>
+            <li>Lecture claire des zones périphériques moins habitées ;</li>
+            <li>Support pour diagnostics urbains, études de mobilité ou planification territoriale.</li>
+        </ul>
+
+
+        <a href="../projets.html" class="back-link">← Retour à tous mes travaux</a>
+
+    </main>
+
+</body>
+</html>

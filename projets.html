@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="css/style.css">
     <style>
         .navbar { position: static !important; background: #111 !important; }
+        .navbar a { color: #fff; }
+        .project-image img { width: 100%; height: 240px; object-fit: cover; display: block; }
     </style>
 </head>
 <body>
@@ -43,19 +45,21 @@
 
             <div class="projects-grid">
 
-                <!-- ===== PROJET : OUIDAH ===== -->
                 <article class="project-card" data-category="teledetection">
-                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-image">
+                        <img src="images/projets/ouidah-2004.jpg" alt="Carte d'occupation du sol de Ouidah en 2004" loading="lazy">
+                    </div>
                     <div class="project-info">
-                        <span>TÉLÉDÉTECTION · SIG</span>
+                        <span>TÉLÉDÉTECTION · ENVIRONNEMENT</span>
                         <h3>Évolution des mangroves à Ouidah</h3>
                         <a href="projets/ouidah.html">Découvrir →</a>
                     </div>
                 </article>
 
-                <!-- ===== PROJET : MARNE ===== -->
                 <article class="project-card" data-category="sig">
-                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-image">
+                        <img src="images/projets/marne.jpg" alt="Carte des bassins versants de la Marne" loading="lazy">
+                    </div>
                     <div class="project-info">
                         <span>SIG · HYDROLOGIE</span>
                         <h3>Bassins versants de la Marne</h3>
@@ -63,19 +67,21 @@
                     </div>
                 </article>
 
-                <!-- ===== PROJET : CROIX-ROUGE ===== -->
                 <article class="project-card" data-category="teledetection">
-                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-image">
+                        <img src="images/projets/croix-rouge.jpg" alt="Images aériennes du campus Croix-Rouge de 1949 à 2022" loading="lazy">
+                    </div>
                     <div class="project-info">
-                        <span>TÉLÉDÉTECTION</span>
+                        <span>TÉLÉDÉTECTION · DIACHRONIE</span>
                         <h3>Évolution du campus Croix-Rouge</h3>
                         <a href="projets/croix-rouge.html">Découvrir →</a>
                     </div>
                 </article>
 
-                <!-- ===== PROJET : LIVRE ===== -->
                 <article class="project-card" data-category="sig">
-                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-image">
+                        <img src="images/projets/livre.jpg" alt="Cartes du bassin versant de la Livre" loading="lazy">
+                    </div>
                     <div class="project-info">
                         <span>HYDROLOGIE · SIG</span>
                         <h3>Bassin versant de la Livre</h3>
@@ -83,9 +89,10 @@
                     </div>
                 </article>
 
-                <!-- ===== PROJET : REIMS ===== -->
                 <article class="project-card" data-category="sig">
-                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-image">
+                        <img src="images/projets/reims.jpg" alt="Carte de densité de population de Reims" loading="lazy">
+                    </div>
                     <div class="project-info">
                         <span>ANALYSE SPATIALE</span>
                         <h3>Densité de population de Reims</h3>
@@ -93,9 +100,10 @@
                     </div>
                 </article>
 
-                <!-- ===== PROJET : ARDRE ===== -->
                 <article class="project-card" data-category="sig">
-                    <div class="project-image placeholder"><span>CARTE</span></div>
+                    <div class="project-image">
+                        <img src="images/projets/ardre.jpg" alt="Carte du relief de l'Ardre supérieur" loading="lazy">
+                    </div>
                     <div class="project-info">
                         <span>RELIEF · HYDROGRAPHIE</span>
                         <h3>Morphodynamique de l'Ardre supérieur</h3>
@@ -103,18 +111,50 @@
                     </div>
                 </article>
 
-                <!-- ===== PROJET : PLATEFORME ===== -->
+                <article class="project-card" data-category="terrain">
+                    <div class="project-image">
+                        <img src="images/projets/terrain-mangrove-trace.jpg" alt="Trace GPS du parcours en pirogue" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <span>TERRAIN · GPS</span>
+                        <h3>Étude de terrain en zone humide : la mangrove</h3>
+                        <a href="projets/terrain-mangrove.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="terrain">
+                    <div class="project-image">
+                        <img src="images/projets/terrain-inventaire-carte.jpg" alt="Carte des arbres du campus" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <span>TERRAIN · BASE DE DONNÉES</span>
+                        <h3>Inventaire des arbres du campus de l'UAC</h3>
+                        <a href="projets/inventaire-arbres.html">Découvrir →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="terrain">
+                    <div class="project-image">
+                        <img src="images/projets/drone-vue.jpg" alt="Vue aérienne du campus par drone" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <span>TERRAIN · DRONE</span>
+                        <h3>Acquisition d'images aériennes par drone</h3>
+                        <a href="projets/drone-uac.html">Découvrir →</a>
+                    </div>
+                </article>
+
                 <article class="project-card" data-category="developpement">
                     <div class="project-image placeholder"><span>PLATEFORME</span></div>
                     <div class="project-info">
                         <span>DÉVELOPPEMENT WEB · DONNÉES</span>
                         <h3>Plateforme de gestion des consommables</h3>
-                        <a href="projets/plateforme.html">Découvrir →</a>
+                        <span>Page détaillée en préparation</span>
                     </div>
                 </article>
 
-                <!-- ===== POUR AJOUTER UN NOUVEAU PROJET : copier un bloc <article> complet
-                     ci-dessus, le coller ici, puis changer data-category, le titre et le lien ===== -->
+                <!-- POUR AJOUTER UN NOUVEAU PROJET : copie un bloc <article> complet ci-dessus,
+                     colle-le ici, puis change data-category, l'image, le titre et le lien. -->
 
             </div>
 
